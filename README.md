@@ -14,6 +14,7 @@ ssh alfonsoadiego.es
 - [veloce-reader-backend](https://github.com/alfonsoadiego/veloce-reader-backend): self-hosted speed reader for EPUB books. Java, Spring Boot.
 - [mini-retro](https://github.com/alfonsoadiego/mini-retro): real-time retrospective board with three production dependencies. TypeScript, Bun.
 - [transcriber](https://github.com/alfonsoadiego/transcriber): local meeting transcription and minutes. Python, Whisper.
+- [training-log](https://github.com/alfonsoadiego/training-log): training calendar that matches my plan with Strava. Astro, TypeScript.
 
 Most of my code lives in my own GitLab, on a Kubernetes cluster at home, and some of it is mirrored here.
 
