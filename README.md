@@ -15,6 +15,6 @@ ssh alfonsoadiego.es
 - [mini-retro](https://github.com/alfonsoadiego/mini-retro): real-time retrospective board with three production dependencies. TypeScript, Bun.
 - [transcriber](https://github.com/alfonsoadiego/transcriber): local meeting transcription and minutes. Python, Whisper.
 
-Most of my code lives in my own GitLab, on a Kubernetes cluster at home. What you see here are mirrors.
+Most of my code lives in my own GitLab, on a Kubernetes cluster at home, and some of it is mirrored here.
 
 [LinkedIn](https://linkedin.com/in/alfonso-adiego) · [alfonsoadiego.es](https://alfonsoadiego.es)
